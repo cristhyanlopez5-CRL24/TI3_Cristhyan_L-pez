@@ -1,0 +1,11 @@
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\bin\Debug\Gestion_Imagenes.exe.config
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\bin\Debug\Gestion_Imagenes.exe
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\bin\Debug\Gestion_Imagenes.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.Form1.resources
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.Properties.Resources.resources
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.csproj.GenerateResource.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.exe
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_Imagenes\Gestion_Imagenes\obj\Debug\Gestion_Imagenes.exe.config

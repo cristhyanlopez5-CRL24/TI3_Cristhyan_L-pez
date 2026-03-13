@@ -1,0 +1,11 @@
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\bin\Debug\Gestion_de_Estudiantes.exe.config
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\bin\Debug\Gestion_de_Estudiantes.exe
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\bin\Debug\Gestion_de_Estudiantes.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.csproj.AssemblyReference.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.Form1.resources
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.Properties.Resources.resources
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.csproj.GenerateResource.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.exe
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.pdb
+C:\Users\Owner\Documents\Nueva carpeta\Gestion_de_Estudiantes\Gestion_de_Estudiantes\obj\Debug\Gestion_de_Estudiantes.exe.config

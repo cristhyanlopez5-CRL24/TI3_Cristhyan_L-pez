@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|c:\\users\\owner\\documents\\nueva carpeta\\gestion_imagenes\\gestion_imagenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|solutionrelative:gestion_imagenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\gestion_imagenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|solutionrelative:gestion_imagenes\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\gestion_imagenes\\imagenmeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6CDCA0CC-CA7A-4F70-BE66-EB1615190D1E}|Gestion_Imagenes\\Gestion_Imagenes.csproj|solutionrelative:gestion_imagenes\\imagenmeta.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\Form1.cs",
+              "RelativeDocumentMoniker": "Gestion_Imagenes\\Form1.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\Form1.cs",
+              "RelativeToolTip": "Gestion_Imagenes\\Form1.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:34:36.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\Form1.cs",
+              "RelativeDocumentMoniker": "Gestion_Imagenes\\Form1.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Gestion_Imagenes\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T06:51:41.384Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ImagenMeta.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\ImagenMeta.cs",
+              "RelativeDocumentMoniker": "Gestion_Imagenes\\ImagenMeta.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\Nueva carpeta\\Gestion_Imagenes\\Gestion_Imagenes\\ImagenMeta.cs",
+              "RelativeToolTip": "Gestion_Imagenes\\ImagenMeta.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T07:28:54.601Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
